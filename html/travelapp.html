@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoVoya</title>
+    <link rel="stylesheet" href="../css/styletravel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+
+        <nav>
+            <h1 class="logo">GoVoya - Bharat Tourism <i class="fa-solid fa-plane"></i></h1>
+            <div class="hamburger" id="hamburger">
+                ☰
+            </div>
+            <div class="navbar" id="navMenu">
+                <ul>
+                    <li> <a href="#home">Home</a></li>
+                    <li> <a href="#features">Features</a></li>
+                    <li> <a href="#destinations">Destinations</a></li>
+                    <li> <a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+
+            <div class="btn">
+                <button onclick="logout()" type="button" class="btn1" id="logoutBtn">Logout</button>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero-content">
+                <h2><span>GoVoya</span> - Where every journey feels personal.</h2>
+                <p>Discover thoughtfully designed trips that match your style and your budget.</p>
+                <button class="hero-btn" type="button">Start your journey</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="../images/hero-bg.jpg" alt="background image">
+            </div>
+
+            <div>
+                <ul class="hero-features">
+                    <li>✔ Personalized itineraries</li>
+                    <li>✔ Budget-friendly planning</li>
+                    <li>✔ 24/7 travel support</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section id="features">
+            <div class="aboutdiv">
+                <div class="mission">
+                    <h3>Personalized Travel Planning</h3>
+                    <p>Our mission is to make travel simple, personal, and accessible—helping every traveler create
+                        meaningful
+                        journeys without stress or overspending.</p>
+                    <img src="../images/aboutimage.jpg" alt="illustration">
+                </div>
+
+                <div class="feature-card">
+                    <div class="card">
+                        <span><i class="fa-duotone fa-solid fa-wallet"></i></span>
+                        <p>Trips designed around your preferences, budget, and travel style.</p>
+                    </div>
+                    <div class="card">
+                        <span><i class="fa-solid fa-mobile"></i></span>
+                        <p>Plan, compare, and book everything in one place.
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="destinations">
+            <h2>Popular Destinations</h2>
+            <div class="dest">
+                <div class="destination1">
+                    <h3>Kerala</h3>
+                    <p class="content"> Known as "God’s Own Country", Kerala is famous for its serene backwaters, lush
+                        green landscapes, and peaceful
+                        beaches. From the calm houseboat rides in Alleppey to the misty hills of Munnar, Kerala offers a
+                        perfect mix of
+                        relaxation and natural beauty.
+                    </p>
+
+                    <p class="content">Experience Ayurveda, traditional cuisine, and vibrant culture while exploring one
+                        of India’s most beautiful
+                        states.</p>
+
+                    <div class="card">
+                        <img src="../images/destination1.jpg" alt="Swiss Alps">
+                        <div class="container">
+                            <h4>Alleppey & Munnar Tour</h4>
+                            <p>5 Days</p>
+                            <p>₹18,000</p>
+                            <a href="#" class="view-tour-btn">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination2">
+                    <h3>Rajasthan</h3>
+                    <p class="content">Rajasthan is the land of kings, known for its majestic forts, royal palaces, and
+                        vibrant culture. Cities like
+                        Jaipur, Udaipur, and Jaisalmer offer a glimpse into India’s rich history and architectural
+                        beauty.</p>
+                    <p class="content"> Enjoy desert safaris, cultural festivals, and traditional Rajasthani cuisine
+                        while exploring this colorful
+                        state.</p>
+
+                    <div class="card">
+                        <img src="../images/destination2.jpg" alt="Northern Lights">
+                        <div class="container">
+                            <h4>Jaipur & Udaipur Tour</h4>
+                            <p>6 Days</p>
+                            <p>₹22,000</p>
+                            <a href="#" class="view-tour-btn">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination3">
+                    <h3>Himachal Pradesh</h3>
+                    <p class="content">
+                        Nestled in the Himalayas, Himachal Pradesh is perfect for mountain lovers. With destinations
+                        like Manali,
+                        Shimla, and Dharamshala, it offers breathtaking views, adventure sports, and peaceful retreats.
+                    </p>
+                    <p class="content">
+                        From snow-covered peaks to scenic valleys, Himachal is ideal for both adventure seekers and
+                        nature lovers.
+                    </p>
+
+
+                    <div class="card">
+                        <img src="../images/destination3.jpg" alt="Water villas">
+                        <div class="container">
+                            <h4>Manali & Shimla Tour</h4>
+                            <p>5 Days</p>
+                            <p>₹20,000</p>
+                            <a href="#" class="view-tour-btn">View Tour</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Goa -->
+                <div class="destination4">
+                    <h3>Goa</h3>
+                    <p class="content">
+                        Goa is India’s most popular beach destination, known for its golden sands, vibrant nightlife,
+                        and Portuguese
+                        heritage. From relaxing beach shacks to thrilling water sports, Goa offers the perfect mix of
+                        fun and relaxation.
+                    </p>
+
+                    <p class="content">
+                        Whether you're looking to party or unwind by the sea, Goa has something for every traveler.
+                    </p>
+
+                    <div class="card">
+                        <img src="../images/destination4.jpg" alt="Goa Beach">
+                        <div class="container">
+                            <h4>North & South Goa Tour</h4>
+                            <p>4 Days</p>
+                            <p>₹15,000</p>
+                            <a href="#" class="view-tour-btn">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kashmir -->
+                <div class="destination5">
+                    <h3>Kashmir</h3>
+                    <p class="content">
+                        Known as “Paradise on Earth”, Kashmir is famous for its breathtaking landscapes, snow-covered
+                        mountains, and serene
+                        lakes. Srinagar’s houseboats and Gulmarg’s snowy slopes make it a dream destination.
+                    </p>
+
+                    <p class="content">
+                        Perfect for nature lovers and honeymooners, Kashmir offers unforgettable scenic beauty and
+                        peaceful experiences.
+                    </p>
+
+                    <div class="card">
+                        <img src="../images/destination5.jpg" alt="Kashmir Valley">
+                        <div class="container">
+                            <h4>Srinagar & Gulmarg Tour</h4>
+                            <p>5 Days</p>
+                            <p>₹25,000</p>
+                            <a href="#" class="view-tour-btn">View Tour</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking">
+            <div class="formcontainer">
+                <h2>Book Your Trip</h2>
+
+                <form class="form-field">
+                    <label class="label-field">Destination:</label>
+                    <input type="text" placeholder="Enter destination" class="input-field" required>
+
+                    <label class="label-field">Travel Date:</label>
+                    <input type="date" class="input-field" required>
+
+                    <label class="label-field">Number of Travelers:</label>
+                    <input type="number" min="1" class="input-field" required>
+
+                    <label class="label-field">Budget:</label>
+                    <input type="text" placeholder="Enter your budget" class="input-field">
+
+                    <br><br>
+                    <button type="submit">Search Trips</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h3>GoVoya - Bharat Tourism</h3>
+                <p>
+                    Where every journey feels personal.
+                    Thoughtfully designed trips tailored to your style and budget.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: support@govoya.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Available 24/7</p>
+            </div>
+
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 GoVoya. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const navMenu = document.getElementById("navMenu");
+
+            hamburger.addEventListener("click", () => {
+                navMenu.classList.toggle("active");
+
+                hamburger.classList.toggle("hidden");
+            });
+        });
+
+        const loggedInUser = localStorage.getItem("loggedInUser");
+
+        if (!loggedInUser) {
+            window.location.href = "SignIn.html";
+        }
+
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+
+            alert("Logged out successfully");
+            window.location.href = "SignIn.html";
+        }
+    </script>
+
+
+</body>
+
+</html>

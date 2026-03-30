@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignIn</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css"
+        integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+          <h1 class="logo"><span class="text-danger">GoVoya - Bharat Tourism</span><i class="fa-solid fa-plane"></i></h1>
+    
+            <div>
+              <a href="SignIn.html" class="btn btn-outline-light me-2">Sign In</a>
+              <a href="SignUp.html" class="btn btn-primary">Sign Up</a>
+            </div>
+    
+          </div>
+        </div>
+      </nav>
+
+    <div class="container">
+        <div class="row justify-content-center align-items-center vh-100">
+            <div class="col-12 col-sm-10 col-md-6 col-lg-4">
+                <div class="login-box">
+
+                    <h3 class="text-center mb-4">Sign In</h3>
+
+                    <form action="#" id="signinForm">
+                        <div class="mb-3">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" class="form-control" name="semail" id="loginEmail"
+                                placeholder="Enter your email id" required>
+                            <span class="error" id="loginEmailError"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label" for="pass">Password</label>
+                            <div class="input-group">
+                                <input class="form-control" type="password" name="spassword" id="loginPass"
+                                    placeholder="Enter Password" required>
+                                <button type="button" class="btn btn-outline-light"
+                                    onclick="togglePassword('loginPass', this)">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                            <span class="error" id="loginPassError"></span>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">Sign In</button>
+                        </div>
+
+                        <p class="text-center mt-3">Doesn't have an account?
+                            <a href="SignUp.html">Sign Up</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../js/index.js"></script>
+</body>
+
+</html>
